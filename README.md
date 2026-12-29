@@ -19,6 +19,3 @@ LLPIN: `AAA-1234`.
 - LLPINs hold no state or year, so the page says so instead of guessing.
 - Old and new state codes are both accepted (OR/OD, UR/UK, CT/CG, TG/TS).
 - O/0 and I/1 mix ups get a one click fix, only if the fix is valid.
-
-## Deploy
-Drag this folder onto https://app.netlify.com/drop, or push it to a repo and enable GitHub Pages.
